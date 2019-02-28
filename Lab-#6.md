@@ -2,20 +2,43 @@
 
 # By: Kayla Danicki and Truc Nguyen
 # Summary
-Lab goal; summary of work performed; summary of outcome
-Lab 1 will be somewhat different since this is an introduction to the equipment.
+With the completion of this lab, the goal was to explore sensors and their implementation to control a simple robot’s movement.  Specifically, for this lab, the goal was to use line sensors and arduino to code the movement of a car. These movements included forward, backward, and turning motion. Eventually, some of this motion was then controlled via the reading of the line sensor. 
 # Materials
-List materials used in the lab (not the testing equipment, but that used to build the lab project)
+* Arduino Car with line sensors (Assembly described in previous lab report)
+* Micro USB for connection of arduino to computer
+* Computer with arduino software
+* White floor tile 
+* Black tape 
+* Flashlight
 # Assembly Procedures
-Provide basic summary of steps performed in lab (Do not copy and paste from lab assignment.) The important part here is to provide detail that you had to develop in the lab which will be more important in later labs.
-You must include Schematics, Engineering Drawings, and Programming if appropriate in this section.
-1. This is step 1.
-2. This is step 2.
-3. This is step 3.
-I am now including an image as an example: 
-![](https://github.com/joedvorak/BAE305-Sp19-Lab1/blob/master/Repository%20Creation.png)
+Part 1: 20/20 Vision
+1. Assemble the robot as described in previous lab report
+2. Power on the robot
+3. Make sure that the line sensors are attached. 
+4. Record the voltage signal produced by the sensor with varying light by placing a lead of the digital multimeter on the 5V and Ground. The varying light includes ambient, bright, and dark. To set the ambient light, record the signal when the line sensor is against the black table surface. To set the bright light, direct the flashlight towards the line sensor. Finally, to set the dark light, place your finger over the line sensor. 
+5. Record all of the read voltages for the lights above for each line sensor. Create a table for the left and right line sensor that displays the read voltages for each light setting. 
+6. Place the robot on the ground with the line sensor above the white tile. 
+7. Read and record to the table described above, the voltage produced by each line sensor.
+8. Move the robot so that the line sensor is above the black electrical tape. 
+9. Read and record to the table described above, the voltage produced by each line sensor. 
+10. Create a program that will read and display the values of the sensors in separate columns on the serial monitor. Then modify the code so that an “X” is displayed before the sensor value if over tape and “O” if not. (The modified code is below)
+
+
+Part 2: Move It, Move It 
+1. Write a code that will control both motors. 
+2. Change the code so that the robot will move forward at 3 different speeds; slow, medium, and fast.
+3. Change the code so that you find the minimum output for the robot to move foward.
+4. Using the code created above, allow the robot to move forward 10 feet, or 10 tiles. Measure the time it takes the robot to reach 10 feet (for each speed).
+5. Record the time it takes to reach 10 feet in a table. 
+6. Create a new code that will make the code turn right, left, reverse, Adapt this code so that the robot will drive in a square, or make four left turns. 
+
+7. Create a new code that will make the robot move forward 10 feet then backwards 10 feet. 
+
+8. Create a new code that will make the robot drive forward for 5 feet and then stop when it reaches a piece of electrical tape. 
+
 # Test Equipment
-List multimeters and other equipment used for testing and creating results.
+* Digital Multimeter 
+* Stopwatch 
 # Test Procedures
 How did you test the system to get your results
 # Test Results
