@@ -54,4 +54,4 @@ How did you test the system to get your results
 # Test Results
 What are your results?
 # Discussion
-Did you make any design decisions that had an impact on the results? How did they impact the results? What do the results mean?
+The whole purpose of this lab is to practice coding a control system to run an already assembled robot moving slow/fast, turn left/right, straight/circle, or backward/forward. We were able to accomplish the task and succeed in coding to make the car response to our program correctly. However, while coding, there were some coding issues were incurred. Some issues we had were the two motor-wheel did not rotate at the same speed; sensor value set up were not correct; initial constants were missing; drained batteries due to over long-time cable plugged-in. It's possible that the issues happened because we did not have much experience with coding Arduino boards. Therefore, this assignment is a good practice and study for us to gain experience for future task. 
