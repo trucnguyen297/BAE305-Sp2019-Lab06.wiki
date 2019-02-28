@@ -23,6 +23,7 @@ Part 1: 20/20 Vision
 9. Read and record to the table described above, the voltage produced by each line sensor. 
 10. Create a program that will read and display the values of the sensors in separate columns on the serial monitor. Then modify the code so that an “X” is displayed before the sensor value if over tape and “O” if not. (The modified code is below)
 
+![](https://github.com/trucnguyen297/BAE305-Sp2019-Lab06/blob/master/Display.png)
 
 Part 2: Move It, Move It 
 1. Write a code that will control both motors. 
@@ -32,9 +33,18 @@ Part 2: Move It, Move It
 5. Record the time it takes to reach 10 feet in a table. 
 6. Create a new code that will make the code turn right, left, reverse, Adapt this code so that the robot will drive in a square, or make four left turns. 
 
+![](https://github.com/trucnguyen297/BAE305-Sp2019-Lab06/blob/master/Square1.png)
+![](https://github.com/trucnguyen297/BAE305-Sp2019-Lab06/blob/master/Square2.png)
+
 7. Create a new code that will make the robot move forward 10 feet then backwards 10 feet. 
 
+![](https://github.com/trucnguyen297/BAE305-Sp2019-Lab06/blob/master/FandB1.png)
+![](https://github.com/trucnguyen297/BAE305-Sp2019-Lab06/blob/master/FandB2.png)
+
 8. Create a new code that will make the robot drive forward for 5 feet and then stop when it reaches a piece of electrical tape. 
+
+![](https://github.com/trucnguyen297/BAE305-Sp2019-Lab06/blob/master/TapeStop1.png)
+![](https://github.com/trucnguyen297/BAE305-Sp2019-Lab06/blob/master/TapeStop2.png)
 
 # Test Equipment
 * Digital Multimeter 
