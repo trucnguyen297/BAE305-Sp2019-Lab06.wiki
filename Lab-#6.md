@@ -54,7 +54,9 @@ How did you test the system to get your results
 # Test Results
 The results achieved were the expected outcomes of this assignment:
 ![](https://raw.githubusercontent.com/trucnguyen297/BAE305-Sp2019-Lab06/master/lab6.png)
+
 10 feet running backward, and 10 feet running forward
+
 Running forward and stopping when the robot censored the black tape
 # Discussion
 The whole purpose of this lab is to practice coding a control system to run an already assembled robot moving slow/fast, turn left/right, straight/circle, or backward/forward. We were able to accomplish the task and succeed in coding to make the car response to our program correctly. However, while coding, there were some coding issues were incurred. Some issues we had were the two motor-wheels did not rotate at the same speed; sensor value setup was not correct; initial constants were missing; drained batteries due to over long-time cable plugged-in. It's possible that the issues happened because we did not have much experience with coding Arduino boards. Therefore, this assignment is a good practice and study for us to gain experience for future task. 
